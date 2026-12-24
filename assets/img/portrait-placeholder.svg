@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 540" fill="none" role="img" aria-label="Portrait cutout placeholder">
+  <defs>
+    <linearGradient id="suitGrad" x1="230" y1="265" x2="230" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="230" y1="68" x2="230" y2="275" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="rimGlow" x1="80" y1="120" x2="380" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#10b981" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="230" y1="280" x2="230" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0f172a" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <!-- Shoulders & Editorial Blazer Silhouette -->
+    <path d="M52 540 C56 446, 86 364, 152 330 L190 310 L270 310 L308 330 C374 364, 404 446, 408 540 Z" fill="url(#suitGrad)"/>
+
+    <!-- Subtle Emerald Rim Accent -->
+    <path d="M52 540 C56 446, 86 364, 152 330 L190 310 L270 310 L308 330 C374 364, 404 446, 408 540" stroke="url(#rimGlow)" stroke-width="3" fill="none"/>
+
+    <!-- Clean Inner Shirt V-Neck -->
+    <path d="M188 312 L230 412 L272 312 Z" fill="url(#shirtGrad)" opacity="0.92"/>
+    <!-- Blazer Lapels -->
+    <path d="M188 312 L156 346 L204 432 L230 412 Z" fill="#1e293b"/>
+    <path d="M272 312 L304 346 L256 432 L230 412 Z" fill="#1e293b"/>
+
+    <!-- Neck -->
+    <path d="M196 250 L264 250 L270 316 C250 330, 210 330, 190 316 Z" fill="#1e293b"/>
+
+    <!-- Head -->
+    <rect x="158" y="84" width="144" height="178" rx="72" fill="url(#headGrad)"/>
+
+    <!-- Stylized Modern Hair Silhouette -->
+    <path d="M154 156 C150 100, 186 64, 232 64 C282 64, 310 98, 306 154 C298 122, 276 108, 240 112 C204 116, 174 118, 154 156 Z" fill="#0f172a"/>
+    <path d="M174 102 C194 74, 244 68, 282 88" stroke="#10b981" stroke-opacity="0.35" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Minimal Editorial Hint Badge on Lower Torso -->
+    <rect x="130" y="452" width="200" height="36" rx="18" fill="#0f172a" fill-opacity="0.72" stroke="#10b981" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="230" y="474" text-anchor="middle" fill="#a7f3d0" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2">YOUR CUTOUT PHOTO HERE</text>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "mikeee-21-github-io",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal developer portfolio of Jay Mike Palang — HTML, Tailwind CSS v4, and vanilla JavaScript.",
+  "scripts": {
+    "css:build": "tailwindcss -i ./src/input.css -o ./dist/output.css --minify",
+    "css:watch": "tailwindcss -i ./src/input.css -o ./dist/output.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
