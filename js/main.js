@@ -118,7 +118,7 @@
           <span class="font-mono text-xs text-slate-300">${esc(project.year)}</span>
         </div>
         <div class="relative z-10 mt-6">
-          <p class="font-display text-3xl sm:text-4xl tracking-wide leading-none text-white/95">${esc(project.title.toUpperCase())}</p>
+          <p class="font-display font-black text-2xl sm:text-3xl tracking-tight leading-tight text-white/95">${esc(project.title)}</p>
           <p class="text-xs text-emerald-200/90 mt-1.5">${esc(project.subtitle)}</p>
         </div>
       </div>`;
