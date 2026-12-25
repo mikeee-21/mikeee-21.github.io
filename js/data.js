@@ -9,179 +9,192 @@
 window.PORTFOLIO_DATA = {
   profile: {
     monogram: "JM",
+    navAvatar: "assets/img/avatar.png",
     fullName: "Jay Mike Palang",
     marqueeName: "JAY MIKE PALANG",
     roleLabel: "ASPIRING FULL-STACK DEVELOPER",
     yearBadge: "2026",
-    availability: "Open to OJT & Junior Developer Roles",
-    location: "Cebu, Philippines",
-    headline: "Building secure, maintainable web applications that solve real community problems.",
+    availability: "Open for OJT / Internship",
+    location: "Talisay City, Cebu",
+    headline: "Learn deeply. Build cleanly. Grow with every project.",
     shortIntro:
-      "I am a 4th-year Information Technology student focused on full-stack web development with Django, PostgreSQL, and Tailwind CSS — turning messy manual workflows into clean, reliable software.",
+      "4th-year BS Information Technology student at Cebu Technological University with hands-on experience in web and mobile development, relational databases, and technical troubleshooting — currently seeking an OJT opportunity to learn, contribute, and grow.",
+    aboutHeading: "An IT student who learns by building — and grows with every project.",
     aboutParagraphs: [
-      "My journey as a developer is best seen through how my work has evolved from my 2nd year in college to today. Early on, I built working systems using procedural PHP and raw queries without frameworks or formal architecture.",
-      "Today, I focus on clean software engineering fundamentals: modular Django MVT architecture, relational PostgreSQL modeling, role-based access control, CSRF/XSS security, automated testing, and responsive Tailwind CSS interfaces.",
-      "I enjoy building practical tools with real human impact — like modernizing barangay communications so critical announcements reach every purok and helping residents request certificates or report incidents online."
+      "Hi, I'm Jay Mike Palang from Talisay City, Cebu — a fourth-year BS Information Technology student at Cebu Technological University – Main Campus. I enjoy creating practical web and mobile applications and finding ways to turn ideas into useful and meaningful solutions. I'm also curious about how technology works and how it can make everyday tasks easier.",
+      "Most of my growth has come from hands-on academic and personal projects. Throughout college, I've gradually improved my approach to development, learning to build more organized applications, solve problems, and work with others to bring ideas to life. These experiences have helped me grow not only in technical knowledge but also in understanding the importance of patience, collaboration, and continuous improvement.",
+      "I don't claim to know everything yet, and that's what keeps me motivated. I'm always open to learning new things, exploring different technologies, and improving my skills. I believe that every project and experience is an opportunity to grow, and I look forward to becoming a better developer while contributing positively to the people I work with."
     ],
     highlights: [
-      { label: "Primary Stack", value: "Django · PostgreSQL · Tailwind CSS" },
-      { label: "Focus Areas", value: "Backend Architecture, Security & Clean UI" },
-      { label: "Current Status", value: "4th-Year BSIT Student · Cebu, PH" },
-      { label: "Availability", value: "Open for Internships & Junior Roles" }
+      { label: "Education", value: "4th-Year BSIT · CTU – Main Campus" },
+      { label: "Location", value: "Talisay City, Cebu, Philippines" },
+      { label: "Certification", value: "TESDA Computer Systems Servicing NC II" },
+      { label: "What I Build", value: "Web & Mobile Applications · IT Troubleshooting" }
     ],
     /**
      * PORTRAIT IMAGE:
      * Replace with your own transparent-background PNG cutout (e.g., via remove.bg)
      * saved to assets/img/portrait.png, then update the path below.
      */
-    portraitImage: "assets/img/portrait-placeholder.svg",
-    portraitIsPlaceholder: true,
+    portraitImage: "assets/img/hero-sculpture.png",
+    portraitIsPlaceholder: false,
 
     /**
      * RESUME PDF:
      * Drop your resume PDF in assets/Jay_Mike_Palang_Resume.pdf and set the path below.
      * Leave as "" to display a clean "Resume Coming Soon" notice when clicked.
      */
-    resumeUrl: "",
+    resumeUrl: "assets/Jay_Mike_Palang_Resume.pdf",
 
     /**
      * CONTACT & SOCIALS:
      * Update email, LinkedIn, and your free Web3Forms access key (https://web3forms.com/).
      */
-    email: "your.email@example.com",
+    contactHeading: "Let's connect.",
+    contactIntro:
+      "As I prepare for my On-the-Job Training (OJT), I'm looking for an opportunity to apply what I've learned, gain practical experience, and continue growing alongside experienced professionals. I'm always open to learning, taking on new challenges, and contributing to meaningful projects. Feel free to reach out if you'd like to connect or discuss an opportunity.",
+    email: "sagaralmike@gmail.com",
     githubUrl: "https://github.com/mikeee-21",
     linkedinUrl: "",
-    web3formsAccessKey: ""
+    web3formsAccessKey: "24b3584b-b3cb-4023-add8-f715a9bd47a9"
   },
 
   projects: [
     {
-      id: "buaya-infosystem",
-      title: "Buaya InfoSystem",
-      subtitle: "Barangay Buaya Information & Citizen Services Platform",
-      featured: true,
-      status: "In Active Refinement",
+      id: "thinkubator",
+      number: "01",
+      title: "Thinkubator",
+      subtitle: "AI-Assisted Gamified Grade 6 Mathematics Web & Mobile Platform",
+      role: "Capstone Developer · Team Project",
+      status: "Capstone Project",
       year: "2026",
-      category: "Full-Stack Web Application",
-      accent: "emerald",
-      screenshot: "", // Optional: e.g. "assets/img/projects/buaya-home.png"
+      category: "Web · Mobile · AI · Unity 6",
+      accent: "slate",
+      previewTags: ["Multi-Tenant Web Portal", "React Native (Expo)", "Gemini RAG", "Unity 6 Quest Map"],
+      screenshot: "assets/img/projects/thinkubator-landing.jpg",
+      gallery: [
+        { src: "assets/img/projects/thinkubator-landing.jpg", caption: "Thinkubator Public Portal & Interactive Quest Preview" },
+        { src: "assets/img/projects/thinkubator-dashboard.png", caption: "Educator Portal — Performance Reports & Competency Radar" }
+      ],
       summary:
-        "A complete architectural rebuild of my 2nd-year PHP college project into a secure, modular Django + PostgreSQL + Tailwind CSS platform for Barangay Buaya, Lapu-Lapu City.",
+        "AI-assisted gamified Grade 6 Mathematics platform aligned with DepEd MATATAG Term 1 — uniting multi-tenant educator web portals, an Expo student app, a Gemini RAG generator, and a 3D Unity 6 Talisay City Quest Map.",
+      cardHighlights: [
+        "Built Django + DRF REST APIs and PostgreSQL database workflows connecting web portals, mobile screens, and Unity.",
+        "Engineered a ChromaDB + Google Gemini RAG pipeline to generate curriculum-aligned, localized math activities.",
+        "Integrated an embedded Unity 6 localized Talisay City Quest Map inside the React Native (Expo) student app."
+      ],
       problem:
-        "Barangay Buaya struggled to deliver important announcements to residents across distant, hard-to-reach puroks, while certificate requests, household records, and incident tracking relied heavily on manual paperwork and walk-in follow-ups.",
+        "Grade 6 learners often struggle with abstract fraction and decimal operations without visual scaffolding or localized context, while educators lack structured tools to generate DepEd-aligned activities and track student mastery.",
       solution:
-        "Built a centralized web platform with 11 modular Django apps uniting purok-wide digital announcements, online certificate requests with QR authenticity verification, resident & household registries, citizen incident reporting with live status tracking, and Katarungang Pambarangay blotter screening.",
+        "Developed a connected multi-platform learning ecosystem featuring Super Admin, School Admin, and Educator web portals, a 3-Stage Visual Training Grounds mobile app in React Native (Expo), a ChromaDB + Google Gemini RAG engine, and an embedded Unity 6 Talisay City 3D Quest Map backed by PostgreSQL.",
+      highlightsLabel: "My Key Contributions",
       highlights: [
-        "Migrated 100+ legacy procedural PHP scripts into 11 clean Django apps with a dedicated service layer and environment-split settings.",
-        "Implemented granular Role-Based Access Control (RBAC), login lockout protection, Pillow-verified UUID uploads, and centralized activity auditing.",
-        "Built live tracking codes (BB-XXXX / INC-XXXX), scannable QR certificate verification, printable CR80 resident ID cards, and automated clearance screening against open blotter cases.",
-        "Backed by 33 automated Django unit & workflow tests and an idempotent demo seeder."
+        "Built backend logic, Django REST Framework endpoints, and relational PostgreSQL database operations supporting multi-tenant school portals and student gameplay.",
+        "Implemented the RAG (ChromaDB + LlamaIndex + Google Gemini) pipeline for generating contextualized, DepEd MATATAG-aligned Grade 6 fraction and decimal activities.",
+        "Developed and integrated the Unity 6 localized Talisay City Quest Map as an embedded Android library inside the React Native (Expo) mobile client.",
+        "Contributed to interactive visual math learning activities on web and mobile and collaborated with teammates on system testing and troubleshooting."
       ],
       techStack: [
         "Python",
-        "Django 6",
-        "PostgreSQL 18",
-        "Tailwind CSS v4",
-        "HTMX",
-        "Alpine.js",
-        "Chart.js"
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "React Native (Expo)",
+        "Tailwind CSS",
+        "TypeScript",
+        "Gemini RAG",
+        "Unity 6"
       ],
-      githubUrl: "https://github.com/mikeee-21/Buaya_InfoSystem",
-      liveUrl: "" // Paste your Render URL here once deployed!
-    },
-    {
-      id: "bbir",
-      title: "Barangay Blotter & Incident Reporting (BBIR)",
-      subtitle: "Citizen Incident Intake & Blotter Escalation Prototype",
-      featured: false,
-      status: "Academic Team Project",
-      year: "2025",
-      category: "Civic Web App",
-      accent: "slate",
-      screenshot: "",
-      summary:
-        "A collaborative academic Django + PostgreSQL system enabling residents to file incident reports with evidence attachments, monitor barangay action remarks, and escalate verified cases to official blotter logs.",
-      problem:
-        "Residents lacked a transparent way to report local disturbances or hazards and check whether barangay officials had verified or acted on their concern.",
-      solution:
-        "Co-developed resident and admin dashboards supporting incident categorization, severity triage, photo/video evidence previews, walk-in staff filing, and one-click conversion into official blotter entries — later refactored into pure Django ORM and merged into Buaya InfoSystem.",
-      highlights: [
-        "Designed resident reporting workflow with future-date validation and live evidence preview.",
-        "Built admin triage views with configurable incident categories, severity tiers, and remarks.",
-        "Later modernized the schema from raw SQL stored functions into clean Django ORM models with full RBAC."
-      ],
-      techStack: ["Python", "Django", "PostgreSQL", "Tailwind CSS", "JavaScript"],
+      isPrivateRepo: true,
       githubUrl: "",
-      liveUrl: ""
+      liveUrl: "",
+      showLiveSoon: false
     },
     {
-      id: "portfolio-site",
-      title: "Personal Developer Portfolio",
-      subtitle: "Editorial Static Portfolio on GitHub Pages",
-      featured: false,
-      status: "Live",
+      id: "buaya-infosystem",
+      number: "02",
+      title: "Buaya InfoSystem",
+      subtitle: "Centralized Barangay Announcements, Certificates & Incident Reporting System",
+      role: "Solo Developer · PHP → Django Rebuild",
+      status: "In Active Refinement",
       year: "2026",
-      category: "Frontend & UI Design",
+      category: "Full-Stack Civic Web App",
       accent: "emerald",
-      screenshot: "",
-      summary:
-        "A zero-backend, ultra-fast responsive developer portfolio built with semantic HTML5, Tailwind CSS v4, and modular vanilla JavaScript for instant loading across desktop and mobile.",
-      problem:
-        "Needed a clean, maintainable personal hub to present case studies, technical growth, and resume links without paying for backend hosting or dealing with free-tier cold-start delays.",
-      solution:
-        "Engineered a single-page editorial layout driven by a centralized js/data.js configuration file, interactive project case-study modals, and backend-free contact form handling deployed automatically via GitHub Pages.",
-      highlights: [
-        "Loads in under a second with zero backend cold starts on GitHub Pages.",
-        "Data-driven rendering lets new projects, screenshots, and live links be added in under a minute.",
-        "Mobile-first responsive layout tested across phone, tablet, and desktop breakpoints."
+      previewTags: ["11 Modular Django Apps", "RBAC & Audit Logs", "QR Certificate Verify", "Incident Tracker"],
+      screenshot: "assets/img/projects/buaya-landing.jpg",
+      gallery: [
+        { src: "assets/img/projects/buaya-landing.jpg", caption: "Buaya InfoSystem — Centralized Public Citizen Portal" }
       ],
-      techStack: ["HTML5", "Tailwind CSS v4", "JavaScript", "GitHub Pages"],
-      githubUrl: "https://github.com/mikeee-21/mikeee-21.github.io",
-      liveUrl: "https://mikeee-21.github.io/"
+      summary:
+        "Modernized rebuild of my 2nd-year college PHP project for Barangay Buaya, Lapu-Lapu City — delivering purok-wide announcements, online certificate tracking with QR verification, and citizen incident reporting.",
+      cardHighlights: [
+        "Rebuilt 100+ legacy procedural PHP scripts into 11 modular Django apps with PostgreSQL and Tailwind CSS v4.",
+        "Added live tracking codes (BB- / INC-), scannable QR certificate verification, households, and printable ID cards.",
+        "Built citizen incident reporting with photo uploads, one-click Blotter escalation, and 33 automated tests."
+      ],
+      problem:
+        "Important barangay announcements often failed to reach residents in distant, hard-to-visit puroks, while certificate requests, resident records, and incident follow-ups relied heavily on manual paperwork and walk-in queues.",
+      solution:
+        "Rebuilt the legacy PHP application from the ground up into a secure, modular Django + PostgreSQL + Tailwind CSS v4 platform unifying purok-wide digital announcements, online certificate workflows with QR verification, household grouping, and citizen incident reporting linked to official Katarungang Pambarangay blotter screening.",
+      highlightsLabel: "Key Technical Highlights",
+      highlights: [
+        "Architected 11 cohesive Django domain apps with a dedicated service layer, environment-split settings, and clean Tailwind CSS v4 templates.",
+        "Implemented granular Role-Based Access Control (RBAC), login lockout protection, Pillow-verified UUID image uploads, and centralized activity auditing.",
+        "Built resident self-service features including tracking codes (BB-XXXX / INC-XXXX), scannable QR authenticity verification, printable CR80 resident ID cards, and automatic clearance screening against open blotter cases.",
+        "Verified core authentication, RBAC, document, household, and incident workflows with 33 automated Django unit tests."
+      ],
+      techStack: [
+        "Python",
+        "Django",
+        "PostgreSQL",
+        "Tailwind CSS",
+        "HTML5",
+        "JavaScript",
+        "HTMX",
+        "Alpine.js"
+      ],
+      isPrivateRepo: false,
+      githubUrl: "https://github.com/mikeee-21/Buaya_InfoSystem",
+      liveUrl: "", // Paste your Render URL here once deployed!
+      showLiveSoon: true
     }
   ],
 
   skills: [
     {
       group: "Backend & Databases",
-      description: "Server-side architecture, data modeling, and security fundamentals.",
+      description: "Building structured Django applications, REST APIs, relational PostgreSQL schemas, and clean database queries.",
       items: [
-        "Python",
-        "Django (MVT)",
-        "Django ORM",
-        "PostgreSQL",
-        "Relational SQL",
-        "Role-Based Access Control",
-        "Authentication & Security",
-        "PHP (Legacy Migration)"
+        { name: "Python", icon: "devicon-python-plain colored" },
+        { name: "Django (MVT)", icon: "devicon-django-plain colored" },
+        { name: "Django REST Framework", icon: "devicon-djangorest-plain colored" },
+        { name: "Django ORM", icon: "devicon-django-plain colored" },
+        { name: "REST APIs", svg: "api" },
+        { name: "PostgreSQL", icon: "devicon-postgresql-plain colored" },
+        { name: "Relational SQL", svg: "database" }
       ]
     },
     {
-      group: "Frontend & Interface",
-      description: "Clean, responsive interfaces built mobile-first.",
+      group: "Frontend & Mobile",
+      description: "Crafting responsive web layouts and cross-platform mobile interfaces with clean UI components.",
       items: [
-        "HTML5",
-        "Tailwind CSS v4",
-        "CSS3",
-        "JavaScript (ES6+)",
-        "Alpine.js",
-        "HTMX",
-        "Responsive Web Design",
-        "Chart.js"
+        { name: "HTML5", icon: "devicon-html5-plain colored" },
+        { name: "CSS3", icon: "devicon-css3-plain colored" },
+        { name: "Tailwind CSS", icon: "devicon-tailwindcss-original colored" },
+        { name: "JavaScript", icon: "devicon-javascript-plain colored" },
+        { name: "React Native (Expo)", icon: "devicon-react-original colored" }
       ]
     },
     {
-      group: "Tools & Engineering Workflow",
-      description: "Everyday tooling for maintainable, collaborative delivery.",
+      group: "Tools & Technical Servicing",
+      description: "Version control, collaborative branching, UI prototyping, database tools, and computer systems servicing.",
       items: [
-        "Git & GitHub",
-        "Branching & Pull Requests",
-        "Automated Unit Testing",
-        "VS Code",
-        "pgAdmin 4",
-        "Pillow & QR Generation",
-        "WhiteNoise & Gunicorn",
-        "GitHub Pages"
+        { name: "Git & GitHub", icons: ["devicon-git-plain colored", "devicon-github-original text-slate-800"] },
+        { name: "Branching & Pull Requests", svg: "branch" },
+        { name: "Figma & Canva", icons: ["devicon-figma-plain colored", "devicon-canva-original colored"] },
+        { name: "VS Code", icon: "devicon-vscode-plain colored" },
+        { name: "pgAdmin 4", svg: "pgadmin" },
+        { name: "Hardware & OS Servicing", svg: "hardware" }
       ]
     }
   ],
@@ -189,24 +202,46 @@ window.PORTFOLIO_DATA = {
   education: [
     {
       degree: "Bachelor of Science in Information Technology (BSIT)",
-      institution: "Update with your University / College Name",
-      period: "2022 – Present (4th Year)",
+      institution: "Cebu Technological University – Main Campus",
+      location: "Cebu City, Philippines",
+      period: "Sep 2023 – Present (4th Year)",
+      logo: "assets/img/ctu-logo.jpg",
       details:
-        "Focused on Web Development, Database Management Systems, Information Assurance & Security, and Software Engineering practices."
+        "Broad IT curriculum covering programming, systems, and web technologies, with relevant coursework in Information Management, Database Management Systems, Web Development, and Information Assurance & Security."
     }
   ],
 
-  certifications: [
+  academicFocus: [
     {
-      title: "Add Your Certification or Training Here",
-      issuer: "Issuing Organization (e.g., Coursera, Cisco, FreeCodeCamp, School Seminar)",
-      date: "2025",
-      credentialUrl: ""
+      title: "Information Management (IM)",
+      note: "Database fundamentals including table relationships, primary and foreign keys, data normalization, organization, and SQL queries."
     },
     {
-      title: "Second Certification / Academic Achievement",
-      issuer: "Update or remove this placeholder inside js/data.js",
-      date: "2026",
+      title: "Database Management Systems (DBMS)",
+      note: "Database design, secure query handling, protecting data from unauthorized access, and preventing vulnerabilities such as SQL injection."
+    },
+    {
+      title: "Web & Application Development",
+      note: "Applying programming and web fundamentals to build responsive, database-backed applications."
+    },
+    {
+      title: "Information Assurance & Security",
+      note: "Foundational principles of protecting information and systems against common security threats and unauthorized access."
+    }
+  ],
+
+  /**
+   * CERTIFICATIONS:
+   * Leave empty ([]) while you don't have certificates yet — the section will
+   * cleanly show your Core Academic Focus instead. Add objects here anytime later!
+   * Example: { title: "Python Basics", issuer: "Coursera", date: "2026", credentialUrl: "" }
+   */
+  certifications: [
+    {
+      title: "Computer Systems Servicing NC II",
+      issuer: "Technical Education and Skills Development Authority (TESDA)",
+      date: "National Certificate II",
+      details: "Computer hardware installation, operating system setup, configuration, and technical troubleshooting.",
       credentialUrl: ""
     }
   ]

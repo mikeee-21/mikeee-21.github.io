@@ -9,16 +9,23 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="dist/output.css">
 </head>
 <body class="bg-white text-slate-800 font-sans antialiased selection:bg-emerald-100 selection:text-emerald-900">
 
   <!-- Sticky Top Navigation -->
   <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <!-- Ultra-thin Emerald Scroll Progress Bar -->
+    <div aria-hidden="true" class="absolute inset-x-0 bottom-0 h-[2px] bg-transparent pointer-events-none overflow-hidden">
+      <div id="scroll-progress" class="h-full w-full origin-left scale-x-0 bg-gradient-to-r from-emerald-500 via-emerald-600 to-emerald-800 will-change-transform"></div>
+    </div>
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="h-16 flex items-center justify-between gap-4">
         <a href="#top" class="flex items-center gap-2.5 group">
-          <span id="nav-monogram" class="h-9 w-9 rounded-xl bg-slate-900 text-emerald-400 font-display text-xl tracking-wider flex items-center justify-center shadow-xs group-hover:bg-emerald-700 group-hover:text-white transition">JM</span>
+          <span class="h-10 w-10 rounded-full bg-gradient-to-br from-emerald-50 via-white to-slate-100 ring-2 ring-emerald-600/20 group-hover:ring-emerald-600/50 overflow-hidden flex items-end justify-center shadow-xs transition shrink-0">
+            <img id="nav-avatar" src="assets/img/avatar.png" alt="Jay Mike Palang" class="h-full w-full object-cover object-top scale-105">
+          </span>
           <div class="leading-tight">
             <span id="nav-name" class="block text-sm font-extrabold text-slate-900 tracking-tight">Jay Mike Palang</span>
             <span class="block text-[11px] font-medium text-slate-500">Developer Portfolio</span>
@@ -26,11 +33,11 @@
         </a>
 
         <nav class="hidden md:flex items-center gap-1 text-sm font-medium text-slate-600">
-          <a href="#about" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">About</a>
-          <a href="#projects" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Projects</a>
-          <a href="#skills" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Skills</a>
-          <a href="#credentials" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Credentials</a>
-          <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Contact</a>
+          <a href="#about" data-nav-section="about" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">About</a>
+          <a href="#projects" data-nav-section="projects" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Projects</a>
+          <a href="#skills" data-nav-section="skills" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Skills</a>
+          <a href="#credentials" data-nav-section="credentials" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Education</a>
+          <a href="#contact" data-nav-section="contact" class="nav-link px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-slate-900 transition">Contact</a>
         </nav>
 
         <div class="hidden md:flex items-center gap-2">
@@ -54,7 +61,7 @@
       <a href="#about" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">About</a>
       <a href="#projects" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Projects</a>
       <a href="#skills" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Skills</a>
-      <a href="#credentials" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Credentials</a>
+      <a href="#credentials" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Education</a>
       <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-slate-700 hover:bg-slate-100">Contact</a>
       <div class="pt-2 border-t border-slate-100 flex gap-2">
         <button type="button" data-resume-trigger class="flex-1 py-2.5 rounded-xl bg-emerald-700 text-white text-xs font-bold text-center cursor-pointer">Download Resume</button>
@@ -65,9 +72,9 @@
 
   <main id="top">
     <!-- ==================== EDITORIAL COVER HERO ==================== -->
-    <section class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white border-b border-slate-200/80">
-      <!-- Subtle Emerald Studio Glow Behind Portrait -->
-      <div aria-hidden="true" class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[28rem] w-[28rem] rounded-full bg-emerald-400/12 blur-3xl"></div>
+    <section id="hero-stage" class="relative overflow-hidden bg-gradient-to-b from-slate-50 via-white to-white border-b border-slate-200/80">
+      <!-- Interactive Emerald Studio Spotlight (tracks cursor smoothly) -->
+      <div id="hero-spotlight" aria-hidden="true" class="pointer-events-none absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 h-[28rem] w-[28rem] rounded-full bg-emerald-400/15 blur-3xl transition-opacity duration-300"></div>
 
       <!-- Editorial Center Stage: Running Giant Name Behind Foreground Portrait -->
       <div class="relative mt-4 sm:mt-6 min-h-[22rem] sm:min-h-[28rem] lg:min-h-[33rem] flex items-end justify-center overflow-hidden">
@@ -82,24 +89,24 @@
         </div>
 
         <!-- Subtle Side Editorial Labels (Desktop) -->
-        <div class="hidden lg:flex items-center justify-between absolute inset-x-0 bottom-8 max-w-6xl mx-auto px-8 pointer-events-none z-20 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400">
+        <div class="hero-enter hero-enter-1 hidden lg:flex items-center justify-between absolute inset-x-0 bottom-8 max-w-6xl mx-auto px-8 pointer-events-none z-20 text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400">
           <div>
             <p class="text-slate-700">BSIT · 4TH YEAR</p>
             <p id="hero-location" class="mt-0.5">CEBU, PHILIPPINES</p>
           </div>
           <div class="text-right">
-            <p class="text-slate-700">PYTHON &middot; DJANGO</p>
-            <p class="mt-0.5">POSTGRESQL &middot; TAILWIND</p>
+            <p class="text-slate-700">WEB &amp; MOBILE APPS</p>
+            <p class="mt-0.5">CTU &middot; MAIN CAMPUS</p>
           </div>
         </div>
 
-        <!-- Layer 1: Foreground Cutout Portrait -->
-        <div class="relative z-10 flex flex-col items-center justify-end pt-4">
+        <!-- Layer 1: Foreground Interactive 3D Sculpture Centerpiece -->
+        <div id="hero-sculpture-wrap" class="hero-enter hero-enter-2 hero-sculpture-wrap relative z-10 flex flex-col items-center justify-end py-3 cursor-pointer">
           <img
             id="hero-portrait"
-            src="assets/img/portrait-placeholder.svg"
-            alt="Jay Mike Palang portrait"
-            class="h-[20rem] sm:h-[26rem] lg:h-[31rem] w-auto max-w-[90vw] object-contain object-bottom drop-shadow-[0_20px_28px_rgba(15,23,42,0.16)] select-none"
+            src="assets/img/hero-sculpture.png"
+            alt="Editorial sculpture centerpiece"
+            class="hero-sculpture-img h-[20rem] sm:h-[25rem] lg:h-[29rem] w-auto max-w-[86vw] object-contain select-none"
           >
         </div>
 
@@ -109,14 +116,14 @@
 
       <!-- Hero Intro & Primary Actions Below Portrait -->
       <div class="relative z-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-14 text-center">
-        <h1 id="hero-headline" class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-snug">
-          Building secure, maintainable web applications that solve real community problems.
+        <h1 id="hero-headline" class="hero-enter hero-enter-3 text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-snug">
+          Learn deeply. Build cleanly. Grow with every project.
         </h1>
-        <p id="hero-intro" class="mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
-          I am a 4th-year Information Technology student focused on full-stack web development with Django, PostgreSQL, and Tailwind CSS — turning messy manual workflows into clean, reliable software.
+        <p id="hero-intro" class="hero-enter hero-enter-4 mt-3 text-sm sm:text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          4th-year BS Information Technology student at Cebu Technological University with hands-on experience in web and mobile development, relational databases, and technical troubleshooting — currently seeking an OJT opportunity to learn, contribute, and grow.
         </p>
 
-        <div class="mt-7 flex flex-wrap items-center justify-center gap-3">
+        <div class="hero-enter hero-enter-5 mt-7 flex flex-wrap items-center justify-center gap-3">
           <a href="#projects" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold shadow-xs transition">
             View Featured Projects
             <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
@@ -136,10 +143,10 @@
     <section id="about" class="py-20 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div class="lg:col-span-7 space-y-4">
+          <div class="lg:col-span-7 space-y-4 reveal">
             <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">About Me</span>
-            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">
-              From procedural scripts to modular, production-minded architecture.
+            <h2 id="about-heading" class="text-3xl font-extrabold text-slate-900 tracking-tight">
+              An IT student who learns by building — and grows with every project.
             </h2>
             <div id="about-paragraphs" class="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed pt-1"></div>
           </div>
@@ -152,12 +159,12 @@
     <!-- ==================== FEATURED PROJECTS ==================== -->
     <section id="projects" class="py-20 bg-slate-50 border-y border-slate-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 reveal">
           <div>
             <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Selected Work</span>
             <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Featured Projects</h2>
             <p class="text-sm text-slate-600 mt-1.5 max-w-2xl">
-              Real-world civic systems and academic builds focused on usability, security, and maintainable backend structure. Click any project to inspect the full case study.
+              Two flagship projects showcasing my work across web, mobile, AI, and database development. Click either project to explore the full case study.
             </p>
           </div>
           <a id="projects-github-link" href="https://github.com/mikeee-21" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-sm font-bold text-emerald-700 hover:underline shrink-0">
@@ -173,11 +180,11 @@
     <!-- ==================== TECHNICAL SKILLS ==================== -->
     <section id="skills" class="py-20 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        <div class="max-w-2xl">
+        <div class="max-w-2xl reveal">
           <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Technical Toolkit</span>
           <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Skills &amp; Technologies</h2>
           <p class="text-sm text-slate-600 mt-1.5">
-            Tools and practices I actively use to design databases, write secure backend logic, and ship responsive interfaces.
+            Technologies and tools I actively use to build backend systems, responsive web and mobile interfaces, and organized team workflows.
           </p>
         </div>
 
@@ -185,22 +192,22 @@
       </div>
     </section>
 
-    <!-- ==================== EDUCATION & CERTIFICATIONS ==================== -->
+    <!-- ==================== EDUCATION & BACKGROUND ==================== -->
     <section id="credentials" class="py-20 bg-slate-50 border-y border-slate-200/80">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        <div class="max-w-2xl">
+        <div class="max-w-2xl reveal">
           <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Background</span>
-          <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Education &amp; Certifications</h2>
+          <h2 id="credentials-heading" class="text-3xl font-extrabold text-slate-900 tracking-tight mt-1">Education</h2>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div class="lg:col-span-5 space-y-4">
-            <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500">Education</h3>
+        <div id="credentials-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-4">
+            <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500">University</h3>
             <div id="education-list" class="space-y-4"></div>
           </div>
-          <div class="lg:col-span-7 space-y-4">
-            <h3 class="text-xs font-bold uppercase tracking-widest text-slate-500">Certifications &amp; Trainings</h3>
-            <div id="certifications-list" class="grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+          <div class="lg:col-span-5 space-y-4">
+            <h3 id="credentials-right-heading" class="text-xs font-bold uppercase tracking-widest text-slate-500">Relevant Coursework</h3>
+            <div id="certifications-list" class="space-y-4"></div>
           </div>
         </div>
       </div>
@@ -210,18 +217,18 @@
     <section id="contact" class="py-20 bg-white">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div class="lg:col-span-5 space-y-5">
+          <div class="lg:col-span-5 space-y-5 reveal">
             <span class="text-xs font-bold uppercase tracking-widest text-emerald-700">Contact</span>
-            <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Let's work together.</h2>
-            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-              I'm open to OJT / internship opportunities, entry-level full-stack developer roles, and meaningful web development collaborations. Feel free to send a message or reach out directly.
+            <h2 id="contact-heading" class="text-3xl font-extrabold text-slate-900 tracking-tight">Let's connect.</h2>
+            <p id="contact-intro" class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              As I prepare for my On-the-Job Training (OJT), I'm looking for an opportunity to apply what I've learned, gain practical experience, and continue growing alongside experienced professionals. I'm always open to learning, taking on new challenges, and contributing to meaningful projects. Feel free to reach out if you'd like to connect or discuss an opportunity.
             </p>
 
             <!-- Direct Email + Copy -->
             <div class="bg-slate-50 rounded-2xl border border-slate-200 p-4 flex items-center justify-between gap-3">
               <div class="min-w-0">
                 <p class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Direct Email</p>
-                <a id="contact-email-link" href="mailto:your.email@example.com" class="font-semibold text-sm text-slate-900 hover:text-emerald-700 truncate block mt-0.5">your.email@example.com</a>
+                <a id="contact-email-link" href="mailto:sagaralmike@gmai.com" class="font-semibold text-sm text-slate-900 hover:text-emerald-700 truncate block mt-0.5">sagaralmike@gmai.com</a>
               </div>
               <button id="copy-email-btn" type="button" class="px-3 py-1.5 rounded-xl bg-white hover:bg-emerald-50 border border-slate-300 hover:border-emerald-300 text-xs font-semibold text-slate-700 hover:text-emerald-800 shrink-0 cursor-pointer transition">
                 Copy
@@ -233,7 +240,7 @@
           </div>
 
           <!-- Backend-Free Contact Form (Web3Forms) -->
-          <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs">
+          <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs reveal" style="--reveal-delay: 90ms;">
             <h3 class="text-base font-bold text-slate-900">Send a Message</h3>
             <p class="text-xs text-slate-500 mt-0.5 mb-5">Messages go directly to my inbox — no login required.</p>
 
@@ -251,11 +258,11 @@
               </div>
               <div>
                 <label for="sender-subject" class="block text-xs font-semibold text-slate-700 mb-1">Subject</label>
-                <input id="sender-subject" name="subject" type="text" placeholder="Internship / Project Inquiry" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:ring-2 focus:ring-emerald-500/20 outline-none">
+                <input id="sender-subject" name="subject" type="text" placeholder="OJT / Internship Inquiry" class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:ring-2 focus:ring-emerald-500/20 outline-none">
               </div>
               <div>
                 <label for="sender-message" class="block text-xs font-semibold text-slate-700 mb-1">Message <span class="text-rose-500">*</span></label>
-                <textarea id="sender-message" name="message" rows="4" required placeholder="Tell me about the role, project, or opportunity..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:ring-2 focus:ring-emerald-500/20 outline-none"></textarea>
+                <textarea id="sender-message" name="message" rows="4" required placeholder="Share details about your OJT program, team, or message..." class="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-sm focus:border-emerald-600 focus:ring-2 focus:ring-emerald-500/20 outline-none"></textarea>
               </div>
               <div id="contact-status" class="hidden rounded-xl p-3 text-xs font-medium"></div>
               <button id="contact-submit" type="submit" class="w-full sm:w-auto px-6 py-2.5 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-sm font-bold shadow-xs transition cursor-pointer">
@@ -277,9 +284,9 @@
   </footer>
 
   <!-- ==================== PROJECT CASE-STUDY MODAL ==================== -->
-  <div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div id="modal-backdrop" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs"></div>
-    <div class="relative z-10 bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden">
+  <div id="project-modal" class="project-modal fixed inset-0 z-50 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div id="modal-backdrop" class="modal-backdrop fixed inset-0 bg-slate-900/60 backdrop-blur-xs"></div>
+    <div id="modal-panel" class="modal-panel relative z-10 bg-white rounded-2xl border border-slate-200 shadow-2xl w-full max-w-2xl max-h-[88vh] flex flex-col overflow-hidden">
       <div class="px-6 py-4 bg-slate-50 border-b border-slate-200 flex items-start justify-between gap-4">
         <div>
           <div id="modal-badges" class="flex flex-wrap items-center gap-1.5 mb-1"></div>

@@ -39,7 +39,8 @@
   align-items: center;
   width: max-content;
   will-change: transform;
-  animation: portfolio-marquee-scroll 34s linear infinite;
+  animation: portfolio-marquee-scroll 46s linear infinite;
+  filter: blur(1.2px);
 }
 
 .hero-marquee-word {
@@ -50,10 +51,140 @@
   letter-spacing: 0.05em;
   white-space: nowrap;
   padding-right: 4rem;
-  color: rgba(6, 78, 59, 0.86); /* Deep refined emerald-900 on light canvas */
+  color: rgba(6, 78, 59, 0.14); /* Calm muted emerald mist — easy on the eyes */
 }
 
 .hero-marquee-word-outline {
-  color: rgba(6, 78, 59, 0.035);
-  -webkit-text-stroke: 1.5px rgba(6, 78, 59, 0.26);
+  color: rgba(6, 78, 59, 0.02);
+  -webkit-text-stroke: 1.5px rgba(6, 78, 59, 0.18);
+}
+
+/* Soft bottom & right-shoulder feather (available if switching back to cropped portrait) */
+.hero-portrait-mask {
+  mask-image:
+    linear-gradient(to top, transparent 0%, black 18%),
+    linear-gradient(to left, transparent 0%, black 6%);
+  mask-composite: intersect;
+  -webkit-mask-image:
+    linear-gradient(to top, transparent 0%, black 18%),
+    linear-gradient(to left, transparent 0%, black 6%);
+  -webkit-mask-composite: source-in;
+}
+
+/* ==================== INTERACTIVE GALLERY SCULPTURE ==================== */
+@keyframes sculpture-idle-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.hero-sculpture-wrap {
+  perspective: 1100px;
+  animation: sculpture-idle-float 6s ease-in-out infinite;
+}
+
+.hero-sculpture-wrap.is-interactive {
+  animation-play-state: paused;
+}
+
+.hero-sculpture-img {
+  will-change: transform, filter;
+  transform-style: preserve-3d;
+  filter: drop-shadow(0 22px 30px rgba(15, 23, 42, 0.17));
+  transition: filter 0.25s ease-out;
+}
+
+/* ==================== HERO STAGGER ENTRANCE ==================== */
+@keyframes hero-fade-up {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 14px, 0) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.hero-enter {
+  opacity: 0;
+  animation: hero-fade-up 0.95s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-enter-1 { animation-delay: 0.06s; }
+.hero-enter-2 { animation-delay: 0.16s; }
+.hero-sculpture-wrap.hero-enter-2 {
+  opacity: 0;
+  animation:
+    hero-fade-up 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0.14s forwards,
+    sculpture-idle-float 6.5s ease-in-out 1.2s infinite;
+}
+.hero-enter-3 { animation-delay: 0.28s; }
+.hero-enter-4 { animation-delay: 0.38s; }
+.hero-enter-5 { animation-delay: 0.48s; }
+
+/* ==================== SILKY SCROLL-REVEAL CHOREOGRAPHY ==================== */
+html.js-anim-ready .reveal {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0) scale(0.985);
+  transition:
+    opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms),
+    transform 0.95s cubic-bezier(0.16, 1, 0.3, 1) var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+html.js-anim-ready .reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* ==================== ACTIVE NAV SCROLL-SPY ==================== */
+.nav-link {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease;
+}
+
+.nav-link.is-active {
+  color: #047857;
+  background-color: #ecfdf5;
+  font-weight: 600;
+}
+
+/* ==================== SMOOTH CASE-STUDY MODAL TRANSITION ==================== */
+.project-modal .modal-backdrop {
+  opacity: 0;
+  transition: opacity 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-modal .modal-panel {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0) scale(0.965);
+  transition:
+    opacity 0.34s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.project-modal.is-open .modal-backdrop {
+  opacity: 1;
+}
+
+.project-modal.is-open .modal-panel {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* ==================== SUBTLE TACTILE CARD LIFT ==================== */
+.card-lift {
+  transition:
+    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.3s ease;
+}
+
+.card-lift:hover {
+  transform: translate3d(0, -4px, 0);
 }
