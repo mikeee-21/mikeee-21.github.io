@@ -244,5 +244,18 @@ window.PORTFOLIO_DATA = {
       details: "Computer hardware installation, operating system setup, configuration, and technical troubleshooting.",
       credentialUrl: ""
     }
-  ]
+  ],
+
+  githubUsername: "mikeee-21",
+
+  soundtrack: {
+    artist: "LANY",
+    tracks: [
+      { title: "XXL", spotifyId: "3l1grOhgJQG4E1E2MjfHWG" },
+      { title: "Out Of My League", spotifyId: "3JSATYGj6yxP1Vc1b49SSK" },
+      { title: "dna", spotifyId: "2McTSCNNzxgDtAqiuibhPI" },
+      { title: "Stuck", spotifyId: "0GfWxo8gFJKgQ96tBrq3qo" },
+      { title: "Thru These Tears", spotifyId: "7GbAp0HKPQW7WnFJAzMoRk" }
+    ]
+  }
 };

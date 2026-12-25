@@ -11,7 +11,7 @@
   const data = window.PORTFOLIO_DATA;
   if (!data) return;
 
-  const { profile, projects, skills, education, academicFocus, certifications } = data;
+  const { profile, projects, skills, education, academicFocus, certifications, githubUsername, soundtrack } = data;
 
   // Safe HTML escaper for text inserted into template strings
   function esc(str) {
@@ -382,6 +382,53 @@
     }
     certList.className = "space-y-3";
     certList.innerHTML = rightHtml;
+  }
+
+  // ==================== 5b. BEYOND THE CODE (GITHUB HEATMAP & SOUNDTRACK) ====================
+  if (githubUsername) {
+    setText("github-handle-label", `@${githubUsername}`);
+    const ghLink = document.getElementById("github-activity-link");
+    const ghImg = document.getElementById("github-chart-img");
+    if (ghLink) ghLink.href = `https://github.com/${githubUsername}`;
+    if (ghImg) {
+      ghImg.src = `https://ghchart.rshah.org/047857/${encodeURIComponent(githubUsername)}`;
+      ghImg.alt = `GitHub contribution heatmap for ${githubUsername}`;
+    }
+  }
+
+  const pillsEl = document.getElementById("soundtrack-pills");
+  const spotifyFrame = document.getElementById("spotify-embed");
+  if (soundtrack && Array.isArray(soundtrack.tracks) && soundtrack.tracks.length && pillsEl && spotifyFrame) {
+    setText("soundtrack-artist", `On repeat · ${soundtrack.artist}`);
+    let activeIdx = 0;
+
+    function renderTrackPills() {
+      pillsEl.innerHTML = soundtrack.tracks
+        .map((t, idx) => {
+          const isActive = idx === activeIdx;
+          const cls = isActive
+            ? "bg-emerald-700 text-white border-emerald-700 shadow-xs"
+            : "bg-white text-slate-700 border-slate-200 hover:border-emerald-300 hover:text-emerald-800";
+          return `<button type="button" data-track-idx="${idx}" class="px-3 py-1.5 rounded-xl border text-xs font-semibold transition cursor-pointer ${cls}">${esc(t.title)}</button>`;
+        })
+        .join("");
+    }
+
+    function selectTrack(idx) {
+      const track = soundtrack.tracks[idx];
+      if (!track) return;
+      activeIdx = idx;
+      spotifyFrame.src = `https://open.spotify.com/embed/track/${encodeURIComponent(track.spotifyId)}?utm_source=generator`;
+      renderTrackPills();
+    }
+
+    pillsEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-track-idx]");
+      if (!btn) return;
+      selectTrack(Number(btn.getAttribute("data-track-idx")));
+    });
+
+    selectTrack(0);
   }
 
   // ==================== 6. CONTACT & SOCIALS ====================
