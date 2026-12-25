@@ -43,11 +43,11 @@
 }
 
 .hero-marquee-word {
-  font-family: var(--font-sans);
-  font-size: clamp(7.25rem, 19.5vw, 17.5rem);
-  font-weight: 700;
+  font-family: var(--font-sans); 
+  font-size: clamp(7.25rem, 15vw, 15.5rem);
+  font-weight: 900;
   line-height: 0.5;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.05em;
   white-space: nowrap;
   padding-right: 4rem;
   color: rgba(6, 78, 59, 0.86); /* Deep refined emerald-900 on light canvas */
