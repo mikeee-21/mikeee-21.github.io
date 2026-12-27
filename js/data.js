@@ -122,6 +122,7 @@ window.PORTFOLIO_DATA = {
       accent: "emerald",
       previewTags: ["11 Modular Django Apps", "RBAC & Audit Logs", "QR Certificate Verify", "Incident Tracker"],
       screenshot: "assets/img/projects/buaya-landing.jpg",
+      video: "assets/video/buaya-highlight.mp4",
       gallery: [
         { src: "assets/img/projects/buaya-landing.jpg", caption: "Buaya InfoSystem — Centralized Public Citizen Portal" }
       ],

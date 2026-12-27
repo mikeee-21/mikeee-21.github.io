@@ -109,6 +109,37 @@
   function renderVisualPreview(project, isReversed) {
     const borderSide = isReversed ? "lg:border-b-0 lg:border-l" : "lg:border-b-0 lg:border-r";
 
+    if (project.video) {
+      return `
+        <div class="relative overflow-hidden bg-slate-100/90 border-b ${borderSide} border-slate-200 p-4 sm:p-5 flex items-center justify-center h-full">
+          <button type="button" data-open-project="${esc(project.id)}" class="block w-full rounded-xl overflow-hidden border border-slate-200/90 bg-white shadow-sm group-hover:shadow-md transition cursor-pointer text-left" title="Click to open Case Study with full video controls">
+            <div class="h-6 px-3 bg-slate-100 border-b border-slate-200 flex items-center justify-between">
+              <div class="flex items-center gap-1.5">
+                <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+                <span class="w-2 h-2 rounded-full bg-slate-300"></span>
+              </div>
+              <span class="inline-flex items-center gap-1 text-[10px] font-mono font-semibold text-emerald-700">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                Demo Reel &middot; ${esc(project.year)}
+              </span>
+            </div>
+            <div class="aspect-[16/9] w-full overflow-hidden bg-slate-900">
+              <video
+                src="${esc(project.video)}"
+                ${project.screenshot ? `poster="${esc(project.screenshot)}"` : ""}
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+                class="project-preview-video w-full h-full object-cover"
+              ></video>
+            </div>
+          </button>
+        </div>`;
+    }
+
     if (project.screenshot) {
       return `
         <div class="relative overflow-hidden bg-slate-100/90 border-b ${borderSide} border-slate-200 p-4 sm:p-5 flex items-center justify-center h-full">
@@ -499,6 +530,21 @@
     document.getElementById("modal-title").textContent = p.title;
     document.getElementById("modal-subtitle").textContent = p.subtitle;
 
+    const videoHtml = p.video
+      ? `<div class="rounded-xl overflow-hidden border border-slate-200 bg-slate-900">
+          <video
+            src="${esc(p.video)}"
+            ${p.screenshot ? `poster="${esc(p.screenshot)}"` : ""}
+            controls
+            autoplay
+            loop
+            muted
+            playsinline
+            class="w-full aspect-[16/9] object-contain bg-slate-950"
+          ></video>
+        </div>`
+      : "";
+
     const galleryItems =
       Array.isArray(p.gallery) && p.gallery.length
         ? p.gallery
@@ -506,7 +552,7 @@
           ? [{ src: p.screenshot, caption: p.title }]
           : [];
 
-    const galleryHtml = galleryItems.length
+    const galleryHtml = !p.video && galleryItems.length
       ? `<div class="grid grid-cols-1 ${galleryItems.length > 1 ? "sm:grid-cols-2" : ""} gap-3">
           ${galleryItems
             .map(
@@ -523,6 +569,7 @@
       : "";
 
     const bodyHtml = `
+      ${videoHtml}
       ${galleryHtml}
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
         <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
@@ -588,6 +635,7 @@
 
   function closeProjectModal() {
     if (!modal || modal.classList.contains("hidden")) return;
+    modal.querySelectorAll("video").forEach((v) => v.pause());
     modal.classList.remove("is-open");
     document.body.style.overflow = "";
     setTimeout(() => {
@@ -806,6 +854,25 @@
     revealEls.forEach((el) => revealObserver.observe(el));
   } else {
     revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  // ==================== 12b. AUTO-PAUSE OFF-SCREEN PREVIEW VIDEOS ====================
+  const previewVideos = document.querySelectorAll(".project-preview-video");
+  if ("IntersectionObserver" in window && previewVideos.length) {
+    const videoObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          const vid = entry.target;
+          if (entry.isIntersecting) {
+            vid.play().catch(() => {});
+          } else {
+            vid.pause();
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+    previewVideos.forEach((v) => videoObserver.observe(v));
   }
 
   // ==================== 13. SCROLL PROGRESS BAR & ACTIVE NAV SPY ====================
