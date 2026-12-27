@@ -165,7 +165,7 @@ window.PORTFOLIO_DATA = {
       title: "Humanon",
       subtitle: "Cross-Platform Study, Schedule & Academic Task Planner (Web & Mobile)",
       role: "Full-Stack Developer · Web & Mobile",
-      status: "Web & Mobile",
+      status: "Live · Web & Mobile",
       year: "2026",
       category: "Web · Mobile · REST API",
       accent: "slate",
@@ -208,7 +208,7 @@ window.PORTFOLIO_DATA = {
       ],
       isPrivateRepo: false,
       githubUrl: "https://github.com/mikeee-21/Humanon",
-      liveUrl: "",
+      liveUrl: "https://humanon.onrender.com",
       showLiveSoon: false
     }
   ],
