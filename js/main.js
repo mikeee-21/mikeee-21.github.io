@@ -556,8 +556,8 @@
       ? `<div class="grid grid-cols-1 ${galleryItems.length > 1 ? "sm:grid-cols-2" : ""} gap-3">
           ${galleryItems
             .map(
-              (img) => `
-              <a href="${esc(img.src)}" target="_blank" rel="noopener noreferrer" class="group block rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-emerald-300 transition">
+              (img, idx) => `
+              <a href="${esc(img.src)}" target="_blank" rel="noopener noreferrer" class="group block rounded-xl overflow-hidden border border-slate-200 bg-slate-50 hover:border-emerald-300 transition ${galleryItems.length === 3 && idx === 0 ? "sm:col-span-2" : ""}">
                 <div class="aspect-[16/9] overflow-hidden bg-slate-900">
                   <img src="${esc(img.src)}" alt="${esc(img.caption)}" class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition duration-300">
                 </div>

@@ -158,6 +158,58 @@ window.PORTFOLIO_DATA = {
       githubUrl: "https://github.com/mikeee-21/Buaya_InfoSystem",
       liveUrl: "", // Paste your Render URL here once deployed!
       showLiveSoon: true
+    },
+    {
+      id: "humanon",
+      number: "03",
+      title: "Humanon",
+      subtitle: "Cross-Platform Study, Schedule & Academic Task Planner (Web & Mobile)",
+      role: "Full-Stack Developer · Web & Mobile",
+      status: "Web & Mobile",
+      year: "2026",
+      category: "Web · Mobile · REST API",
+      accent: "slate",
+      previewTags: ["Django + DRF API", "Expo React Native", "JWT Auth", "SQL Analytics"],
+      screenshot: "assets/img/projects/humanon-landing.jpg",
+      gallery: [
+        { src: "assets/img/projects/humanon-landing.jpg", caption: "Humanon — Public Landing Page & Product Overview" },
+        { src: "assets/img/projects/humanon-dashboard.png", caption: "Student Workspace — Dashboard, Subjects & Deadlines" },
+        { src: "assets/img/projects/humanon-focus.png", caption: "Cross-Device Focus Timer Synced to PostgreSQL" }
+      ],
+      summary:
+        "Full-stack academic productivity and admin platform uniting tasks, conflict-checked class schedules, a cross-device Pomodoro focus timer, and SQL-backed analytics across Web and React Native mobile.",
+      cardHighlights: [
+        "Built a unified Django + DRF (/api/v1/) backend with SimpleJWT rotating refresh tokens and Swagger docs.",
+        "Developed an Expo React Native + TypeScript + NativeWind mobile app with full Student and Admin parity.",
+        "Added conflict-free weekly timetables, resumable focus sessions, and SQL-aggregated engagement analytics."
+      ],
+      problem:
+        "Students often juggle assignments, recurring tasks, overlapping class schedules, and study sessions across disconnected apps, while school administrators lack visibility into engagement, targeted announcements, and student support requests.",
+      solution:
+        "Built a unified Web and Expo React Native mobile workspace backed by a single Django + PostgreSQL server and versioned REST API (/api/v1/) — delivering full Student and Admin parity, rotating JWT authentication, conflict-checked timetables, resumable cross-device focus sessions, and in-app support tickets.",
+      highlightsLabel: "Key Technical Highlights",
+      highlights: [
+        "Designed a versioned Django REST Framework API (/api/v1/) with SimpleJWT rotating refresh tokens, blacklisting, and interactive OpenAPI/Swagger documentation.",
+        "Built an Expo React Native + TypeScript + NativeWind mobile client powered by TanStack Query and Expo SecureStore with Student and Admin workspace parity.",
+        "Engineered semester-scoped class schedule conflict detection, recurring tasks with soft-delete restore, and a PostgreSQL-persisted Focus Timer that resumes across devices.",
+        "Implemented SQL-aggregated productivity and engagement analytics, targeted cohort announcements, legacy bcrypt-to-PBKDF2 password upgrades, and automated API tests."
+      ],
+      techStack: [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "PostgreSQL",
+        "React Native (Expo)",
+        "TypeScript",
+        "Tailwind CSS",
+        "NativeWind",
+        "SimpleJWT",
+        "TanStack Query"
+      ],
+      isPrivateRepo: false,
+      githubUrl: "https://github.com/mikeee-21/Humanon",
+      liveUrl: "",
+      showLiveSoon: false
     }
   ],
 
