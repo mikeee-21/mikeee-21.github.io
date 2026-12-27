@@ -209,6 +209,7 @@ window.PORTFOLIO_DATA = {
       isPrivateRepo: false,
       githubUrl: "https://github.com/mikeee-21/Humanon",
       liveUrl: "https://humanon.onrender.com",
+      apkUrl: "https://github.com/mikeee-21/Humanon/releases/latest",
       showLiveSoon: false
     }
   ],
