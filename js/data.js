@@ -163,36 +163,36 @@ window.PORTFOLIO_DATA = {
       id: "humanon",
       number: "03",
       title: "Humanon",
-      subtitle: "Cross-Platform Study, Schedule & Academic Task Planner (Web & Mobile)",
+      subtitle: "Cross-Platform Task, Schedule & Focus Planner for Students & Professionals (Web & Mobile)",
       role: "Full-Stack Developer · Web & Mobile",
       status: "Live · Web & Mobile",
       year: "2026",
       category: "Web · Mobile · REST API",
       accent: "slate",
-      previewTags: ["Django + DRF API", "Expo React Native", "JWT Auth", "SQL Analytics"],
+      previewTags: ["Student + Work Modes", "Django + DRF API", "Expo React Native", "Native Reminders"],
       screenshot: "assets/img/projects/humanon-landing.jpg",
       gallery: [
         { src: "assets/img/projects/humanon-landing.jpg", caption: "Humanon — Public Landing Page & Product Overview" },
-        { src: "assets/img/projects/humanon-dashboard.png", caption: "Student Workspace — Dashboard, Subjects & Deadlines" },
+        { src: "assets/img/projects/humanon-dashboard.png", caption: "Adaptive Workspace — Dashboard, Routines & Deadlines" },
         { src: "assets/img/projects/humanon-focus.png", caption: "Cross-Device Focus Timer Synced to PostgreSQL" }
       ],
       summary:
-        "Full-stack academic productivity and admin platform uniting tasks, conflict-checked class schedules, a cross-device Pomodoro focus timer, and SQL-backed analytics across Web and React Native mobile.",
+        "Full-stack cross-platform productivity platform supporting both Student / Academic and Personal / Work modes — uniting flexible tasks, conflict-checked schedules, custom native device reminders, a cross-device Focus Timer, and SQL analytics across Web and Android.",
       cardHighlights: [
-        "Built a unified Django + DRF (/api/v1/) backend with SimpleJWT rotating refresh tokens and Swagger docs.",
-        "Developed an Expo React Native + TypeScript + NativeWind mobile app with full Student and Admin parity.",
-        "Added conflict-free weekly timetables, resumable focus sessions, and SQL-aggregated engagement analytics."
+        "Built adaptive Student / Academic and Personal / Work workspace modes backed by a Django + DRF (/api/v1/) API and Neon PostgreSQL.",
+        "Added custom per-task reminders with native mobile (expo-notifications) and desktop browser alerts plus optional undated tasks.",
+        "Shipped a standalone Expo React Native + TypeScript Android APK (v1.1.0) with SimpleJWT auth and full Web-to-Mobile sync."
       ],
       problem:
-        "Students often juggle assignments, recurring tasks, overlapping class schedules, and study sessions across disconnected apps, while school administrators lack visibility into engagement, targeted announcements, and student support requests.",
+        "Students and working professionals often juggle deadlines, recurring tasks, weekly schedules, and focus sessions across disconnected apps — while platforms rarely adapt cleanly between academic workflows and everyday personal or work organization.",
       solution:
-        "Built a unified Web and Expo React Native mobile workspace backed by a single Django + PostgreSQL server and versioned REST API (/api/v1/) — delivering full Student and Admin parity, rotating JWT authentication, conflict-checked timetables, resumable cross-device focus sessions, and in-app support tickets.",
+        "Built a unified Web and Expo React Native mobile workspace powered by a single Django + PostgreSQL (Neon) backend and versioned REST API (/api/v1/) — featuring adaptive Student & Personal/Work modes, conflict-checked weekly schedules, optional-deadline tasks with custom native device/desktop reminders, a cross-device resumable Focus Timer, and an owner-only Admin Console.",
       highlightsLabel: "Key Technical Highlights",
       highlights: [
-        "Designed a versioned Django REST Framework API (/api/v1/) with SimpleJWT rotating refresh tokens, blacklisting, and interactive OpenAPI/Swagger documentation.",
-        "Built an Expo React Native + TypeScript + NativeWind mobile client powered by TanStack Query and Expo SecureStore with Student and Admin workspace parity.",
-        "Engineered semester-scoped class schedule conflict detection, recurring tasks with soft-delete restore, and a PostgreSQL-persisted Focus Timer that resumes across devices.",
-        "Implemented SQL-aggregated productivity and engagement analytics, targeted cohort announcements, legacy bcrypt-to-PBKDF2 password upgrades, and automated API tests."
+        "Engineered Hybrid Workspace Modes (Student / Academic & Personal / Work) with adaptive terminology, guided onboarding, optional due dates, and Year-Round or semester-scoped conflict-checked schedules.",
+        "Designed a versioned Django REST Framework API (/api/v1/) with SimpleJWT rotating refresh tokens, blacklisting, and Swagger/OpenAPI docs deployed live on Render + Neon PostgreSQL.",
+        "Built an Expo React Native + TypeScript + NativeWind standalone Android APK (v1.1.0) using TanStack Query, SecureStore, and local native reminder scheduling via expo-notifications alongside Web desktop alerts.",
+        "Implemented recurring tasks with soft-delete restore, a PostgreSQL-persisted cross-device Focus Timer, SQL-aggregated productivity analytics, and an owner-protected Admin Console with mode filtering and audit logs."
       ],
       techStack: [
         "Python",
