@@ -149,10 +149,7 @@ window.PORTFOLIO_DATA = {
         "Django",
         "PostgreSQL",
         "Tailwind CSS",
-        "HTML5",
-        "JavaScript",
-        "HTMX",
-        "Alpine.js"
+        "JavaScript"
       ],
       isPrivateRepo: false,
       githubUrl: "https://github.com/mikeee-21/Buaya_InfoSystem",
@@ -180,8 +177,8 @@ window.PORTFOLIO_DATA = {
         "Full-stack cross-platform productivity platform supporting both Student / Academic and Personal / Work modes — uniting flexible tasks, conflict-checked schedules, custom native device reminders, a cross-device Focus Timer, and SQL analytics across Web and Android.",
       cardHighlights: [
         "Built adaptive Student / Academic and Personal / Work workspace modes backed by a Django + DRF (/api/v1/) API and Neon PostgreSQL.",
-        "Added custom per-task reminders with native mobile (expo-notifications) and desktop browser alerts plus optional undated tasks.",
-        "Shipped a standalone Expo React Native + TypeScript Android APK (v1.1.0) with SimpleJWT auth and full Web-to-Mobile sync."
+        "Added custom per-task reminders with native mobile and desktop browser alerts plus optional undated tasks.",
+        "Shipped a standalone Expo React Native + TypeScript Android APK (v1.1.0) with token-based auth and full Web-to-Mobile sync."
       ],
       problem:
         "Students and working professionals often juggle deadlines, recurring tasks, weekly schedules, and focus sessions across disconnected apps — while platforms rarely adapt cleanly between academic workflows and everyday personal or work organization.",
@@ -190,8 +187,8 @@ window.PORTFOLIO_DATA = {
       highlightsLabel: "Key Technical Highlights",
       highlights: [
         "Engineered Hybrid Workspace Modes (Student / Academic & Personal / Work) with adaptive terminology, guided onboarding, optional due dates, and Year-Round or semester-scoped conflict-checked schedules.",
-        "Designed a versioned Django REST Framework API (/api/v1/) with SimpleJWT rotating refresh tokens, blacklisting, and Swagger/OpenAPI docs deployed live on Render + Neon PostgreSQL.",
-        "Built an Expo React Native + TypeScript + NativeWind standalone Android APK (v1.1.0) using TanStack Query, SecureStore, and local native reminder scheduling via expo-notifications alongside Web desktop alerts.",
+        "Designed a versioned Django REST Framework API (/api/v1/) with token-based authentication and interactive Swagger/OpenAPI docs deployed live on Render + Neon PostgreSQL.",
+        "Built a standalone Expo React Native + TypeScript Android APK (v1.1.0) with local native mobile reminder notifications alongside Web desktop alerts.",
         "Implemented recurring tasks with soft-delete restore, a PostgreSQL-persisted cross-device Focus Timer, SQL-aggregated productivity analytics, and an owner-protected Admin Console with mode filtering and audit logs."
       ],
       techStack: [
@@ -201,10 +198,7 @@ window.PORTFOLIO_DATA = {
         "PostgreSQL",
         "React Native (Expo)",
         "TypeScript",
-        "Tailwind CSS",
-        "NativeWind",
-        "SimpleJWT",
-        "TanStack Query"
+        "Tailwind CSS"
       ],
       isPrivateRepo: false,
       githubUrl: "https://github.com/mikeee-21/Humanon",
@@ -224,8 +218,7 @@ window.PORTFOLIO_DATA = {
         { name: "Django REST Framework", icon: "devicon-djangorest-plain colored" },
         { name: "Django ORM", icon: "devicon-django-plain colored" },
         { name: "REST APIs", svg: "api" },
-        { name: "PostgreSQL", icon: "devicon-postgresql-plain colored" },
-        { name: "Relational SQL", svg: "database" }
+        { name: "PostgreSQL", icon: "devicon-postgresql-plain colored" }
       ]
     },
     {
@@ -241,10 +234,9 @@ window.PORTFOLIO_DATA = {
     },
     {
       group: "Tools & Technical Servicing",
-      description: "Version control, collaborative branching, UI prototyping, database tools, and computer systems servicing.",
+      description: "Version control, UI prototyping, database tools, and computer systems servicing.",
       items: [
         { name: "Git & GitHub", icons: ["devicon-git-plain colored", "devicon-github-original text-slate-800"] },
-        { name: "Branching & Pull Requests", svg: "branch" },
         { name: "Figma & Canva", icons: ["devicon-figma-plain colored", "devicon-canva-original colored"] },
         { name: "VS Code", icon: "devicon-vscode-plain colored" },
         { name: "pgAdmin 4", svg: "pgadmin" },
